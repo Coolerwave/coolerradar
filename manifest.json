@@ -1,0 +1,76 @@
+{
+  "manifest_version": 3,
+  "name": "CoolerRadar",
+  "version": "1.3.0",
+  "description": "Check your posts' originality before you apply for x.com monetization. Text only for now. Local, private, no account.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://x.com/*",
+    "https://twitter.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_title": "CoolerRadar",
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "src/nav-hook.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "src/namespace.js",
+        "src/selectors.js",
+        "src/lib/text.js",
+        "src/lib/fragments.js",
+        "src/lib/similarity.js",
+        "src/lib/snowflake.js",
+        "src/lib/classify.js",
+        "src/lib/format.js",
+        "src/lib/storage.js",
+        "src/lib/async.js",
+        "src/lib/session.js",
+        "src/lib/settings.js",
+        "src/lib/timeline.js",
+        "src/content/scrape.js",
+        "src/content/search.js",
+        "src/content/card.js",
+        "src/content/ui.js",
+        "src/content/audit.js",
+        "src/content/composer.js",
+        "src/content/main.js"
+      ],
+      "css": [
+        "src/content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

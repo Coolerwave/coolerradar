@@ -1,0 +1,346 @@
+#coolerradar-slot,
+#coolerradar-popover,
+#coolerradar-banner,
+.cr-composer-btn,
+.cr-composer-anchor {
+  --cr-bg: #f6f3ec;
+  --cr-panel: #fffdf8;
+  --cr-ink: #1b1914;
+  --cr-muted: #5e584e;
+  --cr-line: #e3dccf;
+  --cr-accent: #0e6e6a;
+  --cr-accent-ink: #f6f3ec;
+  --cr-ok: #0d6b3a;
+  --cr-warn: #8a4b08;
+  --cr-alert: #8d1d1d;
+  --cr-soft: #e7f4f2;
+  color: var(--cr-ink);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+#coolerradar-slot[data-theme="dark"],
+#coolerradar-popover[data-theme="dark"],
+#coolerradar-banner[data-theme="dark"] {
+  --cr-bg: #102124;
+  --cr-panel: #13292c;
+  --cr-ink: #e7f2f0;
+  --cr-muted: #a9bdb9;
+  --cr-line: #2a4447;
+  --cr-accent: #7ee0d6;
+  --cr-accent-ink: #04221f;
+  --cr-ok: #8ed0a8;
+  --cr-warn: #f0c27a;
+  --cr-alert: #f3b0b0;
+  --cr-soft: #17383a;
+}
+
+#coolerradar-slot {
+  margin: 4px 16px 12px;
+  max-width: 100%;
+  overflow: visible;
+  max-height: none;
+}
+
+#coolerradar-slot.cr-floating {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483000;
+  width: min(420px, calc(100vw - 24px));
+  margin: 0;
+}
+
+#coolerradar-popover {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483000;
+  width: min(440px, calc(100vw - 24px));
+  max-height: min(72vh, 680px);
+  overflow: auto;
+}
+
+#coolerradar-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2147483000;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  padding: 10px 16px;
+  background: var(--cr-panel);
+  color: var(--cr-ink);
+  border-bottom: 1px solid var(--cr-line);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.cr-panel {
+  background: var(--cr-panel);
+  color: var(--cr-ink);
+  border: 1px solid var(--cr-line);
+  border-radius: 16px;
+  padding: 14px 14px 12px;
+  box-shadow: 0 10px 30px rgba(20, 24, 22, 0.06);
+}
+
+.cr-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.cr-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.cr-radar {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--cr-accent);
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 2px var(--cr-panel), inset 0 0 0 4px var(--cr-accent);
+  flex: 0 0 auto;
+}
+
+.cr-at,
+.cr-iso,
+.cr-fine,
+.cr-detail,
+.cr-banner-detail {
+  color: var(--cr-muted);
+}
+
+.cr-at,
+.cr-iso,
+.cr-fine {
+  font-size: 12px;
+}
+
+.cr-lead,
+.cr-summary,
+.cr-notice,
+.cr-detail,
+.cr-fine,
+.cr-progress-label,
+.cr-banner-text {
+  margin: 0;
+}
+
+.cr-summary {
+  font: 600 18px/1.35 Georgia, "Iowan Old Style", Palatino, serif;
+}
+
+.cr-notice {
+  background: var(--cr-soft);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.cr-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cr-row,
+.cr-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.cr-primary,
+.cr-ghost,
+.cr-text-btn,
+.cr-composer-btn {
+  font: 650 13px/1 "Segoe UI", system-ui, sans-serif;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.cr-primary {
+  background: var(--cr-accent);
+  color: var(--cr-accent-ink);
+  border: 1px solid transparent;
+  padding: 8px 12px;
+}
+
+.cr-ghost,
+.cr-text-btn {
+  background: transparent;
+  color: var(--cr-ink);
+  border: 1px solid var(--cr-line);
+  padding: 7px 11px;
+}
+
+.cr-composer-btn {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  margin-inline-end: 8px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid var(--cr-line);
+}
+
+.cr-composer-btn .cr-radar {
+  width: 12px;
+  height: 12px;
+}
+
+.cr-head-side {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cr-diag {
+  margin-top: 8px;
+}
+
+.cr-diag-log {
+  margin: 8px 0 0;
+  overflow: visible;
+  max-height: none;
+  white-space: pre-wrap;
+  font: 11px/1.4 ui-monospace, monospace;
+  color: var(--cr-muted);
+}
+
+.cr-close {
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--cr-ink);
+  font: 400 22px/1 Georgia, serif;
+  cursor: pointer;
+}
+
+#coolerradar-slot button:focus-visible,
+#coolerradar-popover button:focus-visible,
+#coolerradar-banner button:focus-visible,
+.cr-composer-btn:focus-visible,
+.cr-text-btn:focus-visible {
+  outline: 2px solid var(--cr-accent);
+  outline-offset: 2px;
+}
+
+.cr-bar {
+  height: 8px;
+  background: var(--cr-line);
+  border-radius: 99px;
+  overflow: hidden;
+  min-width: 96px;
+  flex: 1 1 120px;
+}
+
+.cr-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--cr-accent);
+}
+
+.cr-new {
+  margin: 0;
+  color: var(--cr-accent);
+  font-weight: 700;
+}
+
+.cr-report,
+.cr-match {
+  border-top: 1px solid var(--cr-line);
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cr-status {
+  margin: 0;
+  font-size: 16px;
+}
+
+.cr-ok { color: var(--cr-ok); }
+.cr-warn { color: var(--cr-warn); }
+.cr-alert { color: var(--cr-alert); }
+.cr-muted, .cr-clear, .cr-possible { color: var(--cr-ink); }
+
+.cr-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.cr-post {
+  border: 1px solid var(--cr-line);
+  border-radius: 12px;
+  padding: 8px 10px;
+  min-width: 0;
+  background: var(--cr-bg);
+}
+
+.cr-role,
+.cr-account,
+.cr-match-title {
+  margin: 0;
+  font-weight: 700;
+}
+
+.cr-body {
+  margin: 8px 0 0;
+  white-space: pre-wrap;
+  max-height: 160px;
+  overflow: auto;
+}
+
+.cr-post a {
+  color: var(--cr-accent);
+}
+
+.cr-quiet {
+  border-top: 1px solid var(--cr-line);
+  padding-top: 8px;
+}
+
+.cr-offscreen {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+}
+
+@media (max-width: 700px) {
+  #coolerradar-slot {
+    margin-left: 8px;
+    margin-right: 8px;
+  }
+
+  .cr-pair {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cr-reqs ul {
+  margin: 6px 0;
+  padding-left: 18px;
+}
+.cr-reqs li {
+  margin: 2px 0;
+}

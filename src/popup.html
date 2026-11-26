@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CoolerRadar</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <p class="mark"><span class="radar" aria-hidden="true"></span> CoolerRadar</p>
+      <p id="where" class="where">Looking at this tab…</p>
+      <p id="summary" class="summary" hidden></p>
+      <button id="quick" type="button" class="go" disabled>Quick check · 10 newest</button>
+      <button id="full" type="button" class="go go-quiet" disabled>Full check · 25</button>
+      <p id="status" class="status" hidden></p>
+      <label class="toggle"><input id="profile-toggle" type="checkbox" /> Show button on profiles</label>
+      <label class="toggle"><input id="composer-toggle" type="checkbox" /> Show check button in composer</label>
+      <p class="fine">Checks your own profile before you apply for X monetization. Text only for now: videos and images are not checked. Runs in this browser only. A match is not proof of copying.</p>
+    </main>
+    <script src="namespace.js"></script>
+    <script src="selectors.js"></script>
+    <script src="lib/format.js"></script>
+    <script src="lib/storage.js"></script>
+    <script src="lib/classify.js"></script>
+    <script src="lib/settings.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
