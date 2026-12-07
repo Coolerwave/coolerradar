@@ -1,5 +1,9 @@
 CoolerRadar by Cooler.
 
+![Built with Grok](https://img.shields.io/badge/built%20with-Grok-black)
+
+Built with Grok.
+
 A free browser extension for people applying to X's Original Content Rewards. Before you apply, it checks your recent posts and shows which ones X might not count as original, so you can rewrite or remove them first.
 
 **Text only for now.** Videos, images and other creatives are not checked yet.
